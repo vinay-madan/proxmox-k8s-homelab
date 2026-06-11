@@ -84,7 +84,7 @@ bashkubectl get nodes
 
 10. Add MetalLB for LoadBalancer support (optional but recommended)
 bashkubectl edit configmap -n kube-system kube-proxy
-# set strictARP: true under ipvs section
+####set strictARP: true under ipvs section
 
 kubectl apply -f https://raw.githubusercontent.com/metallb/metallb/v0.14.9/config/manifests/metallb-native.yaml
 kubectl get pods -n metallb-system
